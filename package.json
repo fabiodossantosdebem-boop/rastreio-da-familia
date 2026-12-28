@@ -1,0 +1,1 @@
+{"description":"Servidor de sincronização do app Rastreio da Família (Node.js, sem dependências)","engines":{"node":">=18"},"main":"server.js","name":"rastreio-da-familia-servidor","private":true,"scripts":{"start":"node server.js","test":"node test-server.js"},"version":"2.0.0"}

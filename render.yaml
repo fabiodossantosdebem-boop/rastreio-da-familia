@@ -1,0 +1,12 @@
+# Blueprint do Render: sobe o servidor como serviço web gratuito.
+# No Render: New > Blueprint, aponte para o repositório com esta pasta
+# (ou crie o serviço manualmente, ver SERVIDOR.md).
+services:
+  - type: web
+    name: rastreio-da-familia
+    runtime: node
+    plan: free
+    rootDir: backend
+    buildCommand: "true"
+    startCommand: node server.js
+    healthCheckPath: /health
